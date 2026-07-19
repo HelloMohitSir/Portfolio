@@ -16,7 +16,7 @@ function Home() {
           </p>
 
           <h1 className="mb-6 text-6xl font-extrabold text-white lg:text-7xl">
-            Mohit Singh
+            Mohit Singh represents Mohit Sir Official 
           </h1>
 
           <h2 className="mb-8 text-2xl font-medium text-gray-400">
