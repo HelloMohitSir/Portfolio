@@ -6,7 +6,7 @@ function Header() {
     <header className="portfolio-header">
       <div className="brand">
         <h1>
-          <i className="fas fa-code"></i> Mohit<span style={{fontWeight:300, color:'#2563eb'}}>·</span>Sir
+          <i className="fas fa-code"></i> Mohit<span style={{fontWeight: 300, color: '#2563eb'}}>·</span>Sir
         </h1>
         <div className="sub">
           <span><i className="fas fa-folder-open"></i> portfolio</span>
